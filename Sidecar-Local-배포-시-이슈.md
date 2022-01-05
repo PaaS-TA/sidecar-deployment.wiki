@@ -1,6 +1,6 @@
 ## kind
 ### kube-proxy issue
-Sidecar에 설정되있는 kind를 배포 시 일부 환경에서 kube-proxy가 정상적으로 배포가 되지 않는 경우가 발생합니다.
+Sidecar에 세팅되있는 kind를 배포 시 일부 환경에서 kube-proxy가 정상적으로 배포가 되지 않는 경우가 발생합니다.
 - kube-proxy 에러 확인방법
 ```
 ## kube-system의 POD 목록 확인
